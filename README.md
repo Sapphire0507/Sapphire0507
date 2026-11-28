@@ -153,7 +153,7 @@ Some of the areas I enjoy exploring outside everyday application development:
 
 <div align="center">
 
-<img height="170" src="https://github-stats-extended.vercel.app/api?username=Sapphire0507&theme=midnight-purple&show_icons=true" alt="GitHub statistics" />
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=Sapphire0507&theme=midnight-purple&show_icons=true&include_all_commits=true" alt="GitHub statistics" />
 
 <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Sapphire0507&theme=midnight-purple&layout=compact&langs_count=8" alt="Most used languages" />
 
@@ -174,5 +174,3 @@ I'm always happy to connect with people who enjoy building, experimenting, and d
 *Build something interesting. Understand how it works. Make it better.*
 
 </div>
-
-testing
