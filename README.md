@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="./banner.png" alt="Siddharth Pardeshi — Profile Banner" width="100%" />
+<img src="./Banner.png" alt="Siddharth Pardeshi — Profile Banner" width="100%" />
 
 # Siddharth Pardeshi
 
